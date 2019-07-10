@@ -10,3 +10,8 @@
 3. Open the new Killians MQ2 folder. You should see three folders and some files.  Open the Macros folder. 
 
 ![](https://i.imgur.com/1sPkXL6.png)
+
+4. Now drag and drop the E3.mac and the three folders (e3 Bot inis, e3 includes, e3 macro inis) from the downloaded repo folder into the macro folder.
+
+![](https://i.imgur.com/Ct9lTRC.png)
+![](https://i.imgur.com/ODReou6.png)
