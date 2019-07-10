@@ -5,7 +5,7 @@
 
 2. Extract Zip file, and find KilliansMQ2.Zip.  Extract this folder to the drive you have your Everquest installation.
 
-![](https://i.imgur.com/GrdVVah.png)![](https://i.imgur.com/95VSEMk.png)
+![](https://i.imgur.com/GrdVVah.png)
 
 3. Open the new Killians MQ2 folder. You should see three folders and some files.  Open the Macros folder. 
 
