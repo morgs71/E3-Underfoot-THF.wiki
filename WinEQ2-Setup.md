@@ -31,7 +31,7 @@ This page will show you the steps to install and setup WinEQ2 to work best with 
 
 ***
 
-6. Your WinEQ2 is now running and is seen on the taskbar by the clock as a small icon.  Right click this icon. and hover over Options then click Preferences.  This will bring up a new screen.
+6. Your WinEQ2 is now running and is seen on the taskbar by the clock as a small icon.  Right click this icon, and hover over Options then click Preferences.  This will bring up a new screen.
 ![](https://i.imgur.com/U3QCHyI.png)
 ![](https://i.imgur.com/rAaRDQZ.png)
 
