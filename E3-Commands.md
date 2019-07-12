@@ -4,6 +4,12 @@
 
 ### Basic:
 * /yes - All bots click yes on confirmation box (good for mass TL)
+* /no - all Bots click no on confirmation box
+* /medon - All bots will Meditate til mana full
+* /medoff - Turns off meditate on Bots
+* /mezit - Will mezz target with spell in Enchanter Bot ini
+* /updateAliases - will update aliases when you update E# files
+
 
 
 ***
@@ -13,14 +19,15 @@
 * /followon /only|Melee - All Melee will Follow
 * /followon /only|Class  - All Chars of specific class will follow
 * /stop  - All bots stop following
-* /MTT - All bots move to selected target
-* /Clickit - All bots will move to your location and make repeated click attempts until sucessful
+* /mtt - All bots move to selected target
+* /ClickIt - All bots will move to your location and make repeated click attempts until sucessful
 * /RTZ  - Run Through Zone. All bots will move to your location, face the same direction as you, and run until they zone
 * /bark <message> - All bots will run to target and say the message to target ( useful for zoning and quests)
 * /Evac - Attempts to cast Evac spells you have set up in the Druid and Wizard Bot Inis
 * /Attendance - Counts bots present, and tells you if any are stuck/lost
 * /thfgate - All bots will use thier Queen charm to travel to the forest
 * /valegate - All bots will use thier token to travel to the vale
+* /DropInvis - All bots drop invisibility
 
 
 ***
@@ -40,6 +47,7 @@
 ***
 
 ### Buffs:
+* /BuffMe - All bots with Group Buffs listed in their Bot Inis will cast those buffs on you
 * /buff - All bots with Group Buffs listed in their Bot Inis will cast those buffs on you
 * /BuffIt - All bots with Group Buffs listed in their Bot Inis cast those buffs on your target
 * /tell <bot> buffme - Anyone can tell one of your bots to buff them with group buffs
@@ -49,6 +57,8 @@
 ***
 
 ### Assists:
+
+* /AssistMe - All bots will Assist on your current target
 * /AssistOn - All bots will Assist on your current target
 * /BackOff  - All bots will Back Off a target they're currently Assisting on
 * /quickburn - All bots will use all Disciplines and AAs set up for Quick Burn in their Bot Inis
@@ -56,7 +66,7 @@
 * /SwarmPets - All bots with Swarm Pet AAs set up in their Bot Inis will Assist and use them
 * /DoTsOn and /DoTsOff  - Turns on/off any DoTs on Command you have set up in your Bot Inis
 * /DebuffsOn /DebuffsOff  - Turns on/off any Debuffs on Command you have set up in your Bot Inis
-
+* /rainon /raidoff - Turns on/off Rain Seplls that you have set in Bot Inis
 
 ***
 
@@ -77,3 +87,6 @@
 
 ### Pets:
 * /pets on/off  - Toggle the use of WoS/Draekon/Other Item summoned pets in Non-Pet class bots.
+* /dpw - Distribute pet weapons to all pets
+* /PetWeapons - Distribute pet weapons to all pets
+* /tell bot "Pet Weapons" - Bot will hand pet weapons to senders pet
