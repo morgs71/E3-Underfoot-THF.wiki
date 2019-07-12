@@ -41,9 +41,7 @@ These are the steps you need to take in order to get the MQ2 auto login feature 
 
 
 ***
-### WinEQ2 Install / Setup
-
-***
 
 
+5. Now you can either make a separate character shortcut for each account (I have never done this), or you can go on to install WinEQ2 and use my auto load bat.
 
