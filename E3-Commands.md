@@ -2,6 +2,12 @@
 
 ***
 
+### Basic:
+* /yes - All bots click yes on confirmation box (good for mass TL)
+
+
+***
+
 ### Movement:
 * /followon -  All bots will follow you  
 * /followon /only|Melee - All Melee will Follow
@@ -11,7 +17,6 @@
 * /Clickit - All bots will move to your location and make repeated click attempts until sucessful
 * /RTZ  - Run Through Zone. All bots will move to your location, face the same direction as you, and run until they zone
 * /bark <message> - All bots will run to target and say the message to target ( useful for zoning and quests)
-* /ConsentMe - All bots will /Consent you to drag their corpses
 * /Evac - Attempts to cast Evac spells you have set up in the Druid and Wizard Bot Inis
 * /Attendance - Counts bots present, and tells you if any are stuck/lost
 * /thfgate - All bots will use thier Queen charm to travel to the forest
@@ -19,6 +24,13 @@
 
 
 ***
+
+### Corpse / Rez:
+* /ConsentMe - All bots will /Consent you to drag their corpses
+* /rezit - Rez target player corpse
+
+***
+
 
 ### CoH:
 * /tell <bot> cohme - bot will summon the sender to them if mage or has item
