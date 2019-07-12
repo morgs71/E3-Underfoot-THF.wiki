@@ -1,4 +1,4 @@
-These are the steps you need to take in order to get the MQ2 auto login feature to work successfully.  Also include is my .Bat file that will make the launching of programs, and login of all bots a simple one click solution.  This will require extra steps and the use of WinEQ2.  If you just want to use Auto Login with separate character shortcuts skip the steps with WinEQ2/EQ-THF.bat
+These are the steps you need to take in order to get the MQ2 auto login feature to work successfully.  Also included is my .Bat file that will make the launching of programs, and login of all bots a simple one click solution.  This will require extra steps and the use of WinEQ2.  If you just want to use Auto Login with separate character shortcuts skip the Installation/setup steps with WinEQ2/EQ-THF.bat
 
 ***
 ### MQ2 AutoLogin Setup
