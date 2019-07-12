@@ -63,3 +63,8 @@ This page will show you the steps to install and setup WinEQ2 to work best with 
 10. If you are using MQ2 AutoLogin you must now load each profile individually by right clicking on WinEQ2 Taskbar icon, then scroll op to Everquest, and then click on the profile name you wish to load.
 
 ![](https://i.imgur.com/CZOIlOk.png)
+
+
+***
+
+11.  When loading each character Everquest may ask you to vote for something.  Let is open a web browser each time and close it.  This will only happen this initial time if you let it do this.  After this step you are good to go.  You can now load all your characters single with the WinEQ2 icon or use the EQ-THF.bat explained in the next page.
