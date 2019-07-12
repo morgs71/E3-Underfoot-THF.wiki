@@ -37,8 +37,29 @@ This page will show you the steps to install and setup WinEQ2 to work best with 
 
 ***
 
+7. Click on the General tab under Everquest. Click the drop down box next to EQPlayNice and change to off. Click Apply.
+
+![](https://i.imgur.com/wJBl71g.png)
 
 
+***
+
+8. Now click on the + sign next to Profiles under the Everquest tab.  Click Profile 1 to edit first character profile. Edit this section as follows then hit apply.
+* Name=Character Name
+* Window Title=Can be character name or leave it alone(I don't change this)
+* Everquest Path=C:/Everquest or what ever directory your EQ exe is in
+* Sound=On/Off  I turn mine off for all characters for performance
+![](https://i.imgur.com/Veo7L8k.png)
 
 
+***
 
+
+9. Now continue filling out profiles for all your characters. Remember to hit Apply for each one or the info will not save.
+
+***
+
+
+10. If you are using MQ2 AutoLogin you must now load each profile individually by right clicking on WinEQ2 Taskbar icon, then scroll op to Everquest, and then click on the profile name you wish to load.
+
+![](https://i.imgur.com/CZOIlOk.png)
