@@ -25,12 +25,18 @@ These are the steps you need to take in order to get the MQ2 auto login feature 
 
 4. For each account you must now enter the correct information detailed below:
 
- * Enter the account name between the brackets.
+* Enter the account name between the brackets.  
+
 ![](https://i.imgur.com/kx6RJo1.png?1)
- * Enter the account password after the equal sign.
+
+* Enter the account password after the equal sign.  
+
 ![](https://i.imgur.com/f3uddk6.png?1)
- * **Leave Server=PEQTGC as is**
- * Enter the character name of the character that will be loaded from this account.
+
+* **Leave Server=PEQTGC as is**  
+
+* Enter the character name of the character that will be loaded from this account.  
+
 ![](https://i.imgur.com/Je2Pkq5.png?1)
 
 
