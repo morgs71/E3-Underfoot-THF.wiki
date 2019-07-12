@@ -28,6 +28,6 @@ This .bat file will enable you to load all three programs, and all your characte
 
 ***
 5. Now your EQ-THF.bat is ready to go.  Make sure you have already loaded each character once with WinEQ2.  To use the EQ-THF.bat file you must Right Click on it then click **Run as Administrator**.  A screen will popup and start loading the three programs, and then your characters.  You can choose which groups to load  or let it go and it will load all.
-
+![](https://i.imgur.com/Saruntc.png)
 
 
