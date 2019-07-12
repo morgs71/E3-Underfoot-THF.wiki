@@ -37,6 +37,11 @@ E3 is a macro for Macroquest 2. It is a complete solution for both small and lar
 
 Macroquest 2 is a program designed to interact with Everquest, and follow a set of commands to help you control your characters.
 
+**What is WinEQ2?**  
+
+WinEQ2 is a boxing software that helps with launching EQ characters, multicore cpu fixes, and AutoLogin support.  It also makes switching between characters very easy with integrated hotkey switching with ALT+Control+1-8, and window naming.
+
+
 **Where do I download the macro and MQ2 build?**
 
 The files are all located here in this repo and instruction to setup both plus other recommended programs is provided in this wiki.
