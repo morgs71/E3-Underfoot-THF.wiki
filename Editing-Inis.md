@@ -1,0 +1,5 @@
+The first time you log into the game with E3 running it will populate your E3 Macro Inis folder.  The first time you log in each character E3 will create a ini with that characters name in the Bot Ini folder.  This is where all your settings and fine tuning will be done to tailor your E3 experience.
+
+When editing anything in E3 you will be using a word processor.  Notepad ++ is my program of choice to do this, but feel free to use another of your liking.  Remember to File/Save after you change anything or the change will not stick.  Also if you are changing an ini while you are playing in game you will need to reload the e3 macro (/mac e3) on each affected character after saving in the word processor. 
+
+The Bot ini files will most likely have to be changed often as you level and acquire new gear/spells/abilities.  Remember not all the functions will work til your are max level, and these should be left off or blank.
