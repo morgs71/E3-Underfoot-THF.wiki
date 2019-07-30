@@ -7,9 +7,10 @@
 * [WinEQ2 Setup](https://github.com/morgs71/E3-Underfoot-THF/wiki/WinEQ2-Setup)
 
 ***
-**INI Setup**
-[E3 Macro Inis](https://github.com/morgs71/E3-Underfoot-THF/wiki/e3-Macro-Inis)
-Bot Inis
+**INI Setup**  
+
+* [E3 Macro Inis](https://github.com/morgs71/E3-Underfoot-THF/wiki/e3-Macro-Inis)
+* Bot Inis
 
 
 ***
