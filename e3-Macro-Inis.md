@@ -10,22 +10,22 @@ This file is used to setup the functions of the different class.  It also lets y
 ***
 
 
-e3 Data.ini
+**e3 Data.ini**
 
 This file keeps variable data on certain aspects of game play such as pet weapons and file paths.  This file does not need to be changed it is filled in automatically.
 
 ***
-Enrage Settings.ini
+**Enrage Settings.ini**
 
 This file controls which mobs the auto attack off function for enrage works on.  This list if filled out automatically as you encounter mobs, and generally does not need to be changed unless you want enrage to not trigger attack off on certain mobs.
 
 
 ***
-General Settings.ini
+**General Settings.ini**
 
 This is an important file which does need to be changed before you start playing.  It contains settings for how E3 will operate, and some fields are blank at start up. Go through this and fill in the fields after you make your characters, but before playing.  If any confusion exists its best to check the example ini included.
 
 ***
-Item Timers.ini
+**Item Timers.ini**
 
 This ini lets you set item cool down timers for certain items that E3 can not auto detect in game.  When E3 senses this on an item it will automatically add it to this ini, and let your know in game.  You then have to manually enter the correct cool down timer into the ini and save it.
