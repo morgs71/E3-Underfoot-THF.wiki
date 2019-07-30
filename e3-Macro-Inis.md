@@ -28,4 +28,4 @@ This is an important file which does need to be changed before you start playing
 ***
 **Item Timers.ini**
 
-This ini lets you set item cool down timers for certain items that E3 can not auto detect in game.  When E3 senses this on an item it will automatically add it to this ini, and let your know in game.  You then have to manually enter the correct cool down timer into the ini and save it.
+This ini lets you set item cool down timers for certain items that E3 can not auto detect in game.  When E3 senses this on an item it will automatically add it to this ini, and let you know in game.  You then have to manually enter the correct cool down timer into the ini and save it.
