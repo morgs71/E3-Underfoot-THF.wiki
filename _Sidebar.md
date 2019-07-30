@@ -8,7 +8,7 @@
 
 ***
 **INI Setup**
-e3 Macro Inis
+[E3 Macro Inis](https://github.com/morgs71/E3-Underfoot-THF/wiki/e3-Macro-Inis)
 Bot Inis
 
 
