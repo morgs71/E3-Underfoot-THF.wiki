@@ -29,3 +29,25 @@ This is an important file which does need to be changed before you start playing
 **Item Timers.ini**
 
 This ini lets you set item cool down timers for certain items that E3 can not auto detect in game.  When E3 senses this on an item it will automatically add it to this ini, and let you know in game.  You then have to manually enter the correct cool down timer into the ini and save it.
+
+***
+**Loot Settings.ini**
+
+This ini controls the auto loot and sell functions.  As your bots loot an item with auto loot E3 will add an entry to this file.  You can then change each entry to Skip , Destroy, or Keep|# an item.  If you add /sell to the end of a line the auto sell feature will sell this item when you go to a merchant.  If interested you can replace this file with my example file which has had extensive work done to it, but beware most lower level quest pieces are destroyed.
+
+***
+**Saved Groups.ini**
+
+This ini keeps track of any groups you have saved.  This can be edited as needed to change group make up, or you can do in game with commands.
+
+
+***
+**Spell Aliases.ini**
+
+This ini handles aliases or nicknames for spells in game.  For example /tell bot SoW with have the bot cat Spirit of Wolf on you if it has the spell.  Here you can set custom aliases for any spell.
+
+
+***
+**Tribute Settings.ini**
+
+This ini is for turning on and off tribute in zones.  This function is untested as I do not believe it works correctly on THF.  It is recommended to leave it alone.
