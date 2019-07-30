@@ -8,6 +8,8 @@
 
 ***
 **INI Setup**
+e3 Macro Inis
+Bot Inis
 
 
 ***
